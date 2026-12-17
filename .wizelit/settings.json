@@ -1,0 +1,279 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "Task",
+      "WebSearch",
+      "Bash(aidlc engine orchestrate next *)",
+      "Bash(aidlc engine orchestrate continue *)",
+      "Bash(aidlc engine orchestrate report *)",
+      "Bash(aidlc engine orchestrate wait *)",
+      "Bash(aidlc engine log decision *)",
+      "Bash(aidlc engine log answer *)",
+      "Bash(aidlc engine log review *)",
+      "Bash(aidlc engine log link *)",
+      "Bash(aidlc engine runtime summary *)",
+      "Bash(aidlc engine intent list *)",
+      "Bash(aidlc engine state lookup *)",
+      "Bash(aidlc version)",
+      "Bash(aidlc --version)",
+      "Bash(aidlc status)",
+      "Bash(aidlc --status)",
+      "Bash(aidlc config --help)",
+      "Bash(aidlc config --show)",
+      "Bash(aidlc config --show --json)",
+      "Bash(aidlc config models --show)",
+      "Bash(aidlc config models --show --json)",
+      "Bash(aidlc config models --help)",
+      "Bash(aidlc config runtime --show)",
+      "Bash(aidlc config runtime --show --json)",
+      "Bash(aidlc config runtime --help)",
+      "Bash(aidlc config providers --show)",
+      "Bash(aidlc config providers --show --json)",
+      "Bash(aidlc config providers --help)",
+      "Bash(aidlc config trust --show)",
+      "Bash(aidlc config trust --show --json)",
+      "Bash(aidlc config trust --help)",
+      "Bash(aidlc config flags --show)",
+      "Bash(aidlc config flags --show --json)",
+      "Bash(aidlc config flags --help)",
+      "Bash(aidlc config project --show)",
+      "Bash(aidlc config project --show --json)",
+      "Bash(aidlc config project --help)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_SKIP_ARTIFACT_GUARD --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_SKIP_REVISION_BACKSTOP --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_SKIP_SUMMARY_CONFIRMATION_GUARD --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_SKIP_HUMAN_PRESENCE_GUARD --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_DISABLE_ENSEMBLE_EVIDENCE --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_DISABLE_PLAN_APPROVAL_GUARD --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_DISABLE_REVIEWER_SCOPE_HOOK --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_DISABLE_REVIEW_FREEZE_HOOK --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_DISABLE_USAGE_TRACKING --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_DISABLE_SENSORS --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_DISABLE_LEARNINGS --yes)",
+      "Bash(aidlc config flags --clear-bypass AIDLC_DISABLE_SUMMARY_CONFIRMATION --yes)"
+    ]
+  },
+  "sessionEnv": {
+    "AIDLC_SESSION_OVERRIDE": "WIZELIT_SESSION_ID",
+    "AIDLC_PROJECT_DIR": "WIZELIT_PROJECT_DIR",
+    "CLAUDE_PROJECT_DIR": "WIZELIT_PROJECT_DIR"
+  },
+  "skills": {
+    "hidden": [
+      "aidlc-approval-handoff",
+      "aidlc-bugfix",
+      "aidlc-build-and-test",
+      "aidlc-ci-pipeline",
+      "aidlc-code-generation",
+      "aidlc-compose",
+      "aidlc-contract-design",
+      "aidlc-delivery-planning",
+      "aidlc-deployment-execution",
+      "aidlc-deployment-pipeline",
+      "aidlc-domain-design",
+      "aidlc-environment-provisioning",
+      "aidlc-express",
+      "aidlc-feasibility",
+      "aidlc-feature",
+      "aidlc-feedback-optimization",
+      "aidlc-functional-design",
+      "aidlc-incident-response",
+      "aidlc-infrastructure-design",
+      "aidlc-intent-capture",
+      "aidlc-market-research",
+      "aidlc-mvp",
+      "aidlc-nfr-design",
+      "aidlc-nfr-requirements",
+      "aidlc-observability-setup",
+      "aidlc-performance-validation",
+      "aidlc-practices-discovery",
+      "aidlc-refined-mockups",
+      "aidlc-requirements-analysis",
+      "aidlc-reverse-engineering",
+      "aidlc-rough-mockups",
+      "aidlc-scope-definition",
+      "aidlc-security-patch",
+      "aidlc-team-formation",
+      "aidlc-units-generation",
+      "aidlc-user-stories"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook deliver-stage-rules",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "Read|Edit|Write|LS|Glob|Grep|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook state-transition-guard",
+            "timeout": 60
+          },
+          {
+            "type": "command",
+            "command": "aidlc engine hook reviewer-scope",
+            "timeout": 60
+          },
+          {
+            "type": "command",
+            "command": "aidlc engine hook review-freeze",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write|Bash|Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook plan-approval-guard",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook record-human-turn",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook session-start",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook session-end",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook write-audit-log",
+            "timeout": 60
+          },
+          {
+            "type": "command",
+            "command": "aidlc engine hook run-sensors",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "TaskUpdate",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook sync-workflow-state",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook record-human-turn",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook rebuild-stage-graph",
+            "timeout": 60
+          }
+        ]
+      },
+      {
+        "matcher": "Task",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook deliver-stage-rules",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook validate-state",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook log-subagent",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "aidlc engine hook continue-workflow",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

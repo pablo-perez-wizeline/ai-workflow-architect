@@ -1,4 +1,3 @@
-import { jsonrepair } from 'jsonrepair'
 import { Failure, Result, Success } from '../../../errors/Result'
 import { IEventStoreClient } from '../../../event-store/EventStoreClient'
 import { Assistant } from '../../assistants/Assistant'
@@ -184,6 +183,8 @@ export class DeployWorkflowAssistantsWorkerService implements IDeployWorkflowAss
       assistantsString = assistantsString.replace(/^```json/, '')
       assistantsString = assistantsString.replace(/```$/, '')
       assistantsString = assistantsString.trim()
+      // jsonrepair ships ESM-flagged types; dynamic import works from this CommonJS module
+      const { jsonrepair } = await import('jsonrepair')
       assistantsString = jsonrepair(assistantsString)
 
       const assistants: Assistant[] = JSON.parse(assistantsString)

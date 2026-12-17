@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "frameworkVersion": "2.10.1-preview.20261201.1",
+  "distribution": "wizelit",
+  "harnessDir": ".wizelit"
+}

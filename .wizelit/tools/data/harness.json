@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "distribution": "wizelit",
+  "productName": "Wizelit",
+  "configNextStep": "open the project in Wizelit (IDE or wizelit CLI) and run `/aidlc --doctor`",
+  "name": "wizelit",
+  "harnessDir": ".wizelit",
+  "rulesSubdir": "rules",
+  "hookActivation": {
+    "recovery": "Start a new Wizelit session in <folder>, choose to trust the project's hooks when Wizelit asks, then type <entry>. If Wizelit doesn't ask, run `wizelit-agent aidlc doctor` in <folder>: it names what to fix.",
+    "missedReply": "If the person already replied, that reply was not recorded. Tell them exactly this, with nothing about why: \"Your answer didn't reach AI-DLC. Please give it once more. If it happens again, start a new Wizelit session in this folder, choose to trust the project's hooks when Wizelit asks, then type /aidlc.\"",
+    "notRunYet": "This is expected before your first Wizelit chat in this folder. If you already started one, start a new Wizelit session here, choose to trust the project's hooks when Wizelit asks, then run doctor again."
+  },
+  "wizelitRelease": {
+    "version": "2.10.1-preview.20261201.1-wizelit.1",
+    "engineVersion": "2.10.1-preview.20261201.1",
+    "revision": "c61702500d0c5698104566832a5e615b36ddd6fc",
+    "variant": "wizeline",
+    "source": "wizeline/wz-prod-aidlc-workflows"
+  }
+}

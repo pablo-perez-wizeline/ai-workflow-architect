@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "distribution": "wizelit",
+  "productName": "Wizelit",
+  "configNextStep": "open the project in Wizelit (IDE or wizelit CLI) and run `/aidlc --doctor`",
+  "firstRunSteps": [
+    "1. Open this folder in Wizelit (the IDE extension, or run `wizelit` here).",
+    "2. Choose to trust the project's hooks when Wizelit asks.",
+    "3. /aidlc \"what you want built\"  describe your first intent"
+  ],
+  "harnessDir": ".wizelit",
+  "onboarding": ".wizelit/rules/aidlc-onboarding.md",
+  "managedDirectories": [
+    ".wizelit",
+    "aidlc"
+  ],
+  "rootIntegrations": [
+    {
+      "path": ".gitignore",
+      "policy": "managed-block",
+      "marker": "gitignore",
+      "shared": "union",
+      "legacySignatures": {
+        "wholeFileHashes": [
+          "sha256:51cb399f2257236cbf63e18cb2e317d75913f1771b5402707a2508cf5f81fa57"
+        ]
+      }
+    },
+    {
+      "path": "AGENTS.md",
+      "policy": "managed-block",
+      "marker": "agents",
+      "shared": "identical",
+      "legacySignatures": {
+        "wholeFileHashes": [
+          "sha256:8d28f3ef1c2f7ec3495aa9278912e41537acbbb85e0f40e96e5625a7c96af311"
+        ]
+      }
+    }
+  ],
+  "legacyManagedFileHashes": {
+    ".wizelit/agents/aidlc-architecture-reviewer-agent.md": [
+      "sha256:0416c18f6aeb901d957166c2ff8fc7219019c2b173609306e0f9db2b702b00dc"
+    ],
+    ".wizelit/agents/aidlc-composer-agent.md": [
+      "sha256:cf7c011da8ee01191193bc4a4a8349f6bafe5b28e990b417657b9d5c3b7eeb58"
+    ],
+    ".wizelit/agents/aidlc-pipeline-deploy-agent.md": [
+      "sha256:238ee2206d48fac972852068bb209604bf92afc697051fed674726442a422279"
+    ],
+    ".wizelit/agents/aidlc-product-lead-agent.md": [
+      "sha256:5ff51a18c43edb7364fc1b9fe83b6473dbdc83d29ab137d37f825e82a05df6c8"
+    ],
+    ".wizelit/aidlc-common/conductor.md": [
+      "sha256:49d0e4183ffc8f65e082558a0b2808597cd11c731a810999d5d5ee78d7b10e27"
+    ],
+    ".wizelit/aidlc-common/protocols/stage-definition.md": [
+      "sha256:4450cb05300b8ea632906917a62ccb84242a01a746704c5c87b75f030fe8302e"
+    ],
+    ".wizelit/aidlc-common/protocols/stage-protocol-construction.md": [
+      "sha256:b4e48262bec3dd1cb2998c09a252e948b9b3463799a68590468f80166263f724"
+    ],
+    ".wizelit/aidlc-common/protocols/stage-protocol-ensemble.md": [
+      "sha256:cf1087c2f6042adcc3fe090a4cd9c652aac258c0b3a984f4aa9feaad76f3da56"
+    ],
+    ".wizelit/aidlc-common/protocols/stage-protocol-learnings.md": [
+      "sha256:194a423e922732ded5c5beb6a5173fe3fd189d2bd0b87568a534d1ecb71c15a9"
+    ],
+    ".wizelit/aidlc-common/protocols/stage-protocol-recovery.md": [
+      "sha256:84559fc1a9420affc1af0903281d64ce67e2428082823c6526c2a94dca0f3ebc"
+    ],
+    ".wizelit/aidlc-common/protocols/stage-protocol-reviewer.md": [
+      "sha256:9f1a028eb1ad501b471fea152654c5645d005b09fa5c45b40a9cd81583dd44ca"
+    ],
+    ".wizelit/aidlc-common/protocols/stage-protocol-swarm.md": [
+      "sha256:078a13e6db55793e1efdadf950cd89c32b159baf9fc273c1270a4cedbe297b1a"
+    ],
+    ".wizelit/aidlc-common/protocols/stage-protocol.md": [
+      "sha256:a25695da22a8133206792ecc37f82fa67d439d6af211861b3e02f0182d773814"
+    ],
+    ".wizelit/aidlc-common/stages/construction/build-and-test.md": [
+      "sha256:d04091f6f8f3d3e6df7fc48a256b9cbfafc227fd8bf4703ec5dca8c7d2172c35"
+    ],
+    ".wizelit/aidlc-common/stages/construction/ci-pipeline.md": [
+      "sha256:94cf78a26397c2f7e1a539c7c4be27e9e0a8ad631a87b3f3b8e7cf7f205b99d9"
+    ],
+    ".wizelit/aidlc-common/stages/construction/code-generation.md": [
+      "sha256:f41da9f719e078ff5dcb5c30f40139757676369e1e4df20bdc66bd14cd84e87d"
+    ],
+    ".wizelit/aidlc-common/stages/construction/functional-design.md": [
+      "sha256:cc79c1bde38227a989492d4fb0b94d65842c7b06017dfec8e5936d5c62167b75"
+    ],
+    ".wizelit/aidlc-common/stages/construction/infrastructure-design.md": [
+      "sha256:e5a290925413ca15fa172df3e05846bbfb6a8bd1b18c5c2d3ec82c2bbb103980"
+    ],
+    ".wizelit/aidlc-common/stages/construction/nfr-design.md": [
+      "sha256:adf9a352be97d77d962ad327e0379a9922c0bdd352b4d7dc638be64ecd840ed6"
+    ],
+    ".wizelit/aidlc-common/stages/construction/nfr-requirements.md": [
+      "sha256:aa845902cf9fb176368147f963455387d867af01abb29a7cc1c5389d97c69912"
+    ],
+    ".wizelit/aidlc-common/stages/ideation/approval-handoff.md": [
+      "sha256:bc0562514127f0ef206ed0496511b24422fe7412c9aa48bbe0abf33960ae6eb7"
+    ],
+    ".wizelit/aidlc-common/stages/ideation/feasibility.md": [
+      "sha256:c77047a09b53735df2790a9c12355990391eb22cec3851926f023ec0616c0624"
+    ],
+    ".wizelit/aidlc-common/stages/ideation/intent-capture.md": [
+      "sha256:84dda229481de34aee8de2428e7cf08f23ae4dbe75725f89e12448a65ad16f4d"
+    ],
+    ".wizelit/aidlc-common/stages/ideation/market-research.md": [
+      "sha256:085ec34019063319ae6c8f7854d8c4bfabc57ea634df5dc115dea5d57163a3a9"
+    ],
+    ".wizelit/aidlc-common/stages/ideation/rough-mockups.md": [
+      "sha256:734e602b81d6491097f156ee81cb31ab464f9c8c6f6c2ab20b5aaca438b7e7bc"
+    ],
+    ".wizelit/aidlc-common/stages/ideation/scope-definition.md": [
+      "sha256:9d0f862826d891b8fda4075d90fb6bc867b96faf2bd6d6f1e8ab6b0be8823ce8"
+    ],
+    ".wizelit/aidlc-common/stages/ideation/team-formation.md": [
+      "sha256:53b523ccf5ae3aa7611f777151bca535d8cfe011d715ddab9294633313dbc114"
+    ],
+    ".wizelit/aidlc-common/stages/inception/contract-design.md": [
+      "sha256:939db65b8895ea45e7fe666c0b9a7abb5dae8b8e8627fed3cb7967af8d701096"
+    ],
+    ".wizelit/aidlc-common/stages/inception/delivery-planning.md": [
+      "sha256:2f97cfd4fc54ff3975426486bcc1054ffafe85a016125c31bdbab980cf7be256"
+    ],
+    ".wizelit/aidlc-common/stages/inception/domain-design.md": [
+      "sha256:aeead2b729fcc6860bb214b53a481abead11ac4489c0ee3f4ff64c9a46c1b33e"
+    ],
+    ".wizelit/aidlc-common/stages/inception/practices-discovery.md": [
+      "sha256:7e7b436e53097d56197a9cbde4e934c0e69c85d3323d8e7cb11cc9bc18d947ae"
+    ],
+    ".wizelit/aidlc-common/stages/inception/refined-mockups.md": [
+      "sha256:b0cb799e81156943e8ca54cb0c7a9ebcf08d9c32ba5b60a67874e1f2da95618c"
+    ],
+    ".wizelit/aidlc-common/stages/inception/requirements-analysis.md": [
+      "sha256:7e3c629ff6eb035d445b561cda9d6137527aa6061d7ed5517f5c68c813bbf5b9"
+    ],
+    ".wizelit/aidlc-common/stages/inception/reverse-engineering.md": [
+      "sha256:4aaeb2bf21f89cc711797e712bc95c02ccbc97b10cafc9c596249a0075d1a8ca"
+    ],
+    ".wizelit/aidlc-common/stages/inception/units-generation.md": [
+      "sha256:582aab712540803d8d56f0333397513eecc2fb6a0e5465e2fc51cf5a31f2ebdd"
+    ],
+    ".wizelit/aidlc-common/stages/inception/user-stories.md": [
+      "sha256:eef84ec6a941745bd0818f32f46dee22a58ee45f2f87f9707521374d942cccbc"
+    ],
+    ".wizelit/aidlc-common/stages/initialization/state-init.md": [
+      "sha256:44fd8a119b7f5a943779760efbcff27eb86ded69fc0eed5a1dc55992f952b9b9"
+    ],
+    ".wizelit/aidlc-common/stages/initialization/workspace-detection.md": [
+      "sha256:0ef1d487bc5dce7550d30d80289f3450680e165a199624f8d8cb31ad6e34295f"
+    ],
+    ".wizelit/aidlc-common/stages/operation/deployment-execution.md": [
+      "sha256:b383385619e2ac755b0214fbda4a51cdad2eb6d363d3ebf5314d50d8ec23ca14"
+    ],
+    ".wizelit/aidlc-common/stages/operation/deployment-pipeline.md": [
+      "sha256:0948592b6df490e5815f48467e2a4de4b190657efba5af1a164e382fd02d23ed"
+    ],
+    ".wizelit/aidlc-common/stages/operation/environment-provisioning.md": [
+      "sha256:ee6b63c3db3dc090b1fd7b9fdc9ceb7867b2cdcb0f1550f975340499fa2d2b4e"
+    ],
+    ".wizelit/aidlc-common/stages/operation/feedback-optimization.md": [
+      "sha256:9dd6b8c91cc167ee762d779ea02e741584abac6e1ffded82ef8aaa77a3dfb81e"
+    ],
+    ".wizelit/aidlc-common/stages/operation/incident-response.md": [
+      "sha256:d510e8b9326f2dceefdef2517e7e3e588c2ba6182fd4d2fe012049f8a1acb9c6"
+    ],
+    ".wizelit/aidlc-common/stages/operation/observability-setup.md": [
+      "sha256:50c2d438166627d6337a804b797a6c764416456e44eefda5623023f653edce41"
+    ],
+    ".wizelit/aidlc-common/stages/operation/performance-validation.md": [
+      "sha256:a03b8fb42ea0fabb956e4ee4bd0d55fc26cc7bd44435f0a11c195926df0b4aaf"
+    ],
+    ".wizelit/hooks/aidlc-rebuild-stage-graph.ts": [
+      "sha256:a6b88a6269b5c8cdc8ca1f18c069ce2f43213e114c0033540b71dbba38429dfd"
+    ],
+    ".wizelit/hooks/aidlc-statusline.ts": [
+      "sha256:d99002955266676c105af31b1320762884154a215673b74b809eddf85136ac17"
+    ],
+    ".wizelit/knowledge/aidlc-architecture-reviewer-agent/reviewing.md": [
+      "sha256:e8703445a8a70b207cad23fe76aa5405eb4583c5db47fc05b954c9669ebc50d5"
+    ],
+    ".wizelit/knowledge/aidlc-composer-agent/composing.md": [
+      "sha256:2843140f378dc8e0ca8b8068de3bbff95ff897ff07f037d7c66540adde9e1d88"
+    ],
+    ".wizelit/knowledge/aidlc-developer-agent/re-artifacts.md": [
+      "sha256:5f67094f1542e223d679004506bb58f151e5b8107b13ed373cfe2b7cf77111c9"
+    ],
+    ".wizelit/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md": [
+      "sha256:38c66875305f2d6ad140ebb24d86e36aabd890648ba6224a61bc0309b096a13e"
+    ],
+    ".wizelit/knowledge/aidlc-product-lead-agent/reviewing.md": [
+      "sha256:bd095bb0020d98dbe7a23ab7357c2ef3d39a019bea254952acff1daa1cc3a841"
+    ],
+    ".wizelit/knowledge/aidlc-shared/audit-format.md": [
+      "sha256:96632cc1d20ef30e5d125a9f2382ca60bf53e3a9b0cbdec3305709f8853c225a"
+    ],
+    ".wizelit/knowledge/aidlc-shared/state-template.md": [
+      "sha256:0431fc86ac7c5eda2a2f36473d6287f0a7aef4ee6099715569980a5a158c7299"
+    ],
+    ".wizelit/knowledge/aidlc-shared/worktree-info-schema.md": [
+      "sha256:58718ea71c1a33a988df514c0291684717e5ca3bea5ced3bad4f08a6951a1486"
+    ],
+    ".wizelit/rules/aidlc-onboarding.md": [
+      "sha256:5fc4da63257da8f5268a9dc852f9a2b63ef5c5ecf9a99bca75454153e8c76963"
+    ],
+    ".wizelit/sensors/aidlc-claim-sources.md": [
+      "sha256:88721068802b58ffb24ffd3f29f0163a0bbc865e4b9942d7b331e22af33abef1"
+    ],
+    ".wizelit/sensors/aidlc-linter.md": [
+      "sha256:c3c65754ebaf5120034100caac791d59c6fb77f88f04be8c98e34f2ef4faf8c0"
+    ],
+    ".wizelit/sensors/aidlc-required-sections.md": [
+      "sha256:2f2e47d8238487d57523dc25ba978c71c2541e3d72b4ea253bde9ca195492a04"
+    ],
+    ".wizelit/sensors/aidlc-traceability.md": [
+      "sha256:28db4e7a240051e2e480785d1a5679a43cdf7ee0c40eee5a57f369f48b1d53f0"
+    ],
+    ".wizelit/sensors/aidlc-type-check.md": [
+      "sha256:7cd34c02d5d8a6541e0a4edf8c96e070fbcb8f298fe3b5dda969d92c7f55063d"
+    ],
+    ".wizelit/sensors/aidlc-upstream-coverage.md": [
+      "sha256:d1be8251b643c0bf642ec6c06f545ae12d6e1d36749bb1fa4bcbad40ca0f44be"
+    ],
+    ".wizelit/settings.json": [
+      "sha256:7d796cb7f1578b200b3985b0e044a7862e47723751c937c12f55cf7c34fb7d03"
+    ],
+    ".wizelit/skills/aidlc/SKILL.md": [
+      "sha256:625186413fa1ce6d4ce6ad9262f5ba2fa78e59139c6f7c8a15a05101e190021e"
+    ],
+    ".wizelit/skills/aidlc/composer.md": [
+      "sha256:143cf38dddbd93be326bd637654e53f74fb30fd45f628d6a019e887da6e4269d"
+    ],
+    ".wizelit/skills/aidlc-approval-handoff/SKILL.md": [
+      "sha256:53c448f67bad3f2cd393bf7e52e8c9142d6359a948b6d29ec4f445411a87b769"
+    ],
+    ".wizelit/skills/aidlc-bugfix/SKILL.md": [
+      "sha256:c86684abea95df230b9913bb02d452e58525665ce5115983b4549fad88d1b650"
+    ],
+    ".wizelit/skills/aidlc-build-and-test/SKILL.md": [
+      "sha256:b76d968d43940e8fd2a6c97d693dd46b116f46aefaff0410466b0ddc7d0e7f4e"
+    ],
+    ".wizelit/skills/aidlc-ci-pipeline/SKILL.md": [
+      "sha256:ef6d7621f344f685d4f3fb3e7bd77cb57ecb29a3eb8b7e720e9e47bbffd1ff61"
+    ],
+    ".wizelit/skills/aidlc-code-generation/SKILL.md": [
+      "sha256:ccc710788f5c501935b1a71fb1dbb01d2c0fc9326348558aed0ad769a3bc99b6"
+    ],
+    ".wizelit/skills/aidlc-compose/SKILL.md": [
+      "sha256:8062e36bbd9fa012da5fed0c50a3ef93627826beb12f0b479f7ccbdbea410230"
+    ],
+    ".wizelit/skills/aidlc-contract-design/SKILL.md": [
+      "sha256:5d6c66be745671d9a2548d1f8766aca48c6acee6f462d52f2acd143d0c9aaf83"
+    ],
+    ".wizelit/skills/aidlc-delivery-planning/SKILL.md": [
+      "sha256:1a1f61590bb7dd1aad4f5206a44cb46c2541243593fbe448db5cfa4a37a750c9"
+    ],
+    ".wizelit/skills/aidlc-deployment-execution/SKILL.md": [
+      "sha256:c0641c39ab0b8d3fabddf78c2e9cf53e2cab52981745a9593f16ebd0a8f588d7"
+    ],
+    ".wizelit/skills/aidlc-deployment-pipeline/SKILL.md": [
+      "sha256:fea401cc976d4f67abf610509fa3316b943731c09db68ea93c0d4b0bf2cb52f9"
+    ],
+    ".wizelit/skills/aidlc-domain-design/SKILL.md": [
+      "sha256:5b993b297524dfb63e0c5b36e8f4156da91f9183d39f671b9a593acfd9577622"
+    ],
+    ".wizelit/skills/aidlc-environment-provisioning/SKILL.md": [
+      "sha256:8168002d4d8688a7927614ee069545f3641fc660cfbdbe4095fa64cef27a3181"
+    ],
+    ".wizelit/skills/aidlc-express/SKILL.md": [
+      "sha256:a8d0c14962cb42f0dd131ecc15a1790c542388bba9363458d8f1ae2c2c087cd3"
+    ],
+    ".wizelit/skills/aidlc-feasibility/SKILL.md": [
+      "sha256:4c0f38c177aac18e270c6ddf938191476fc5ed7b1aa075eee04782f3a018a077"
+    ],
+    ".wizelit/skills/aidlc-feature/SKILL.md": [
+      "sha256:f7c32bd3d63c16a5172d84417e1b2f278f9c43fac0c69fa73f58dd04bb273dbe"
+    ],
+    ".wizelit/skills/aidlc-feedback-optimization/SKILL.md": [
+      "sha256:7b4b500324a944fc8874aa4b11c26fddb5a44fb86347173e489e6be65e11e21d"
+    ],
+    ".wizelit/skills/aidlc-functional-design/SKILL.md": [
+      "sha256:39e546a0ef7c208b222bdfadc240c3a5a5e754effc0960605fa596a8c6eeb11a"
+    ],
+    ".wizelit/skills/aidlc-incident-response/SKILL.md": [
+      "sha256:4f9f2e7f4e44710ee24f66b81704e6103b19ca0df1d917cc80d9465ffc1121b1"
+    ],
+    ".wizelit/skills/aidlc-infrastructure-design/SKILL.md": [
+      "sha256:849677968354e98e93464c6a9d1a6a52281a98c4804e5d6d09108dd166f83a13"
+    ],
+    ".wizelit/skills/aidlc-init/SKILL.md": [
+      "sha256:1e632eea9b6da1b2bd931e72d82815a9961f6bcb0dedc7ffa6368fd165511769"
+    ],
+    ".wizelit/skills/aidlc-intent-capture/SKILL.md": [
+      "sha256:fbbe8e2f11dc40a9b07b529635d72cafac34b4b641eaf4643ca598f658f35a0b"
+    ],
+    ".wizelit/skills/aidlc-knowledge/SKILL.md": [
+      "sha256:6dc81bc68ec49b7eeaff76c8d2af7b8a00965d86794b5aa8a4c8ebb5019d244a"
+    ],
+    ".wizelit/skills/aidlc-market-research/SKILL.md": [
+      "sha256:0aabfea08c6f85d13eeaedd8fdc73124661cf353b329a2e89fa0158dd5a722ab"
+    ],
+    ".wizelit/skills/aidlc-mvp/SKILL.md": [
+      "sha256:b29e382aa5a68e87b470ccdd59b1e87048d584c7ac3ac9cef28d50203957e469"
+    ],
+    ".wizelit/skills/aidlc-nfr-design/SKILL.md": [
+      "sha256:9ffc60c147ad92b6847f3925c88bbd69114cd2d770f5b560e558257feb7cdf9a"
+    ],
+    ".wizelit/skills/aidlc-nfr-requirements/SKILL.md": [
+      "sha256:c6125b7e13b9cadf8f8ecfa0ef587a33e712486c99a9d70cafa0d431aba1abe5"
+    ],
+    ".wizelit/skills/aidlc-observability-setup/SKILL.md": [
+      "sha256:f487115184616533dd5c7c1d18e39d3cd423e32e26f371392e94f4b93e8738e9"
+    ],
+    ".wizelit/skills/aidlc-outcomes-pack/SKILL.md": [
+      "sha256:56388a563f5527fcf1bf74d012af500d769e841d8e4226067a9fde072f6bc698"
+    ],
+    ".wizelit/skills/aidlc-performance-validation/SKILL.md": [
+      "sha256:2780f5aa02e8feb339bc0393385f51e7a7cc336d7e4fb01d4bfbc8ce16840fba"
+    ],
+    ".wizelit/skills/aidlc-practices-discovery/SKILL.md": [
+      "sha256:491c2f1023f27199c0a78668283da0ce3b46e196cc5bd95ed048443cb0908c8f"
+    ],
+    ".wizelit/skills/aidlc-refined-mockups/SKILL.md": [
+      "sha256:6bea0ccac40a7619012a0b585de12b52c6c728fbf13502073e100224c9135517"
+    ],
+    ".wizelit/skills/aidlc-replay/SKILL.md": [
+      "sha256:f798048b812553a27fd3321ed6f3afb5f7e269d0fe90b8c3b35e53244a991c9e"
+    ],
+    ".wizelit/skills/aidlc-requirements-analysis/SKILL.md": [
+      "sha256:ca02e80a459adeb0b105d9e051b772d69268c09f76b2293dabbc85f77e54be01"
+    ],
+    ".wizelit/skills/aidlc-reverse-engineering/SKILL.md": [
+      "sha256:89c2538a764bde8ca0c274c5d3cbbd3e6c04b7ad5cf4a0a9a196fbe8acfcdcbf"
+    ],
+    ".wizelit/skills/aidlc-rough-mockups/SKILL.md": [
+      "sha256:e46865012e859499de037e2ce83825cff08223384fc9f23744efecaee88142d6"
+    ],
+    ".wizelit/skills/aidlc-scope-definition/SKILL.md": [
+      "sha256:c949516748148487f1b0bde02a710093ec067bb97c3b7634d97381b970b9c696"
+    ],
+    ".wizelit/skills/aidlc-security-patch/SKILL.md": [
+      "sha256:ac78753d039d256a5c348813ff5f47c50212e292b25d5906c0042789481424bf"
+    ],
+    ".wizelit/skills/aidlc-session-cost/SKILL.md": [
+      "sha256:2080ab716992a4bff39b4dae99f2fc4865dedaa6725e61f5a3c4f6543c827c6e"
+    ],
+    ".wizelit/skills/aidlc-team-formation/SKILL.md": [
+      "sha256:030e5dec8f0fe8147f468610c6e2a246aa180437e033030788172f9b681d325c"
+    ],
+    ".wizelit/skills/aidlc-units-generation/SKILL.md": [
+      "sha256:7b9a11c2c0fe311cde20be2c554fdca8ff33cc3bb214a7df17c5378ce8f9aa16"
+    ],
+    ".wizelit/skills/aidlc-user-stories/SKILL.md": [
+      "sha256:eb1f2719f945b1a8d3c1d5c2478c9ec229ed1b4edae495f0147fa50dc60122c0"
+    ],
+    ".wizelit/tools/aidlc-command.ts": [
+      "sha256:1278993709a2955a97c050d69492663fefb7c176afaeafe0564e4c9486c4285c"
+    ],
+    ".wizelit/tools/aidlc-runtime-paths.ts": [
+      "sha256:fbe543ff01044618a1380c0d793d9fd3fc5dbd28b0f6aba95df08274fe1fabf3"
+    ],
+    ".wizelit/tools/data/aidlc-projection.json": [
+      "sha256:4acc11b193d3c33dfe6478595140f90f90a369a9aa8e1c34ece52f23b3eae01f"
+    ]
+  }
+}
